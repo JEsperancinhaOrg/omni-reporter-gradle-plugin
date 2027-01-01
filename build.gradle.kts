@@ -53,7 +53,7 @@ tasks.jacocoTestReport {
     }
 }
 
-val JACOCO = "0.8.14"
+val JACOCO = "0.8.16"
 val JUPITER = "6.0.2"
 
 configure<JavaPluginExtension> {
